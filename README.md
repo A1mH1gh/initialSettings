@@ -78,5 +78,5 @@ l.clarity.ms
 
 # .png, css, gif, woff2, woff를 제외하는 정규식은?
 ```
-/^((?!\/?(dom\.js|js\.js)|\.(png|css|gif|woff2?|ico|svg|jpg|woff)$).)*$/
+/^((?!\/?(dom\.js|\.js\?ver|\.css\?ver)|\.(png|js|css|gif|woff2?|ico|svg|jpg|woff)$).)*$/
 ```
